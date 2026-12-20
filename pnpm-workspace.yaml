@@ -1,0 +1,5 @@
+allowBuilds:
+  sharp: set this to true or false
+overrides:
+  # 2026-12-21 security: GHSA-w3gc-668g-rf8f cross-spawn < 7.1.1
+  cross-spawn@7: ^7.1.1
